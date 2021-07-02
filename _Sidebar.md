@@ -2,4 +2,5 @@
 1. [Theory](https://github.com/SurrealVectors/Soevnn/wiki/Theory)
    - [Domain](https://github.com/SurrealVectors/Soevnn/wiki/Domain)
    - [Neurons As Information](https://github.com/SurrealVectors/Soevnn/wiki/Neurons-As-Information)
+   - [Locally Estimated Operators](https://github.com/SurrealVectors/Soevnn/wiki/Locally-Estimated-Operators)
 1. [Implementation](https://github.com/SurrealVectors/Soevnn/wiki/Implementation)
