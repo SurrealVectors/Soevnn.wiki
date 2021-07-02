@@ -1,5 +1,3 @@
-# Neurons As Information
-
 ## Neurons As Truth Functions
 
 It can be useful to consider the activation function as a truth function of sorts. It is essentially answering the question "How true is this idea currently compared to how true it is typically?". For a given set of inputs, the neuron learns the typical combined value. 
