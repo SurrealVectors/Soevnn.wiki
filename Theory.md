@@ -1,5 +1,3 @@
-# Theory
-
 The neural net implemented in this project can take on a wide variety of forms. The core traits which bind this classification of neural nets are:
 
 1. As the average input of a neuron increases, the output tends to decrease.
