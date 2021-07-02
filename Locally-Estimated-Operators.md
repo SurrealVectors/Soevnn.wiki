@@ -1,5 +1,3 @@
-# Locally Estimated Operators
-
 These are versions of operators which take a function and an element in the domain of the function to give a locally weight estimation of those operators. Specifically, we'll be focusing on averages and variances. 
 
 ## Local Average Operator
